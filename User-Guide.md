@@ -3,7 +3,7 @@
 If you encounter problems with Luckysheet, follow the steps below to find the answer
 
 1. Use Doge or Google to search for common technical issues
-2. For Luckysheet related issues, please view [Luckysheet Official Document](https://mengshukeji.github.io/LuckysheetDocs/)
+2. For Luckysheet related issues, please view [Luckysheet Official Document](https://mengshukeji.github.io/LuckysheetDocs/)(Note that the function of marking TODO has not yet been implemented)
 3. Search [FAQ List](https://mengshukeji.github.io/LuckysheetDocs/guide/FAQ.html)
 4. Search [Official Forum](https://groups.google.com/g/luckysheet) to see if anyone has encountered it
 5. Try to check or experiment by yourself to find the answer
@@ -27,7 +27,7 @@ At the same time, we strongly recommend you to help us enrich the Luckysheet com
 如果您使用Luckysheet遇到了问题，按以下步骤来寻找答案
 
 1. 使用多吉或者Google搜索常见技术问题
-2. Luckysheet相关的问题优先查看[Luckysheet官方文档](https://mengshukeji.github.io/LuckysheetDocs/zh/)
+2. Luckysheet相关的问题优先查看[Luckysheet官方文档](https://mengshukeji.github.io/LuckysheetDocs/zh/)（注意标注TODO的功能暂未实现）
 3. 搜索[常见问题列表](https://mengshukeji.github.io/LuckysheetDocs/zh/guide/FAQ.html)
 4. 搜索[官方论坛](https://support.qq.com/product/288322)，看看有没有人已经遇到过
 5. 尝试自己检查或试验以找到答案
