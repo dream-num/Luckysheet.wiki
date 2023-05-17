@@ -4,7 +4,7 @@ EN
 
 Luckysheet is exported to an XLSX file, the front end passes in the luckysheet json, and the back end returns the XLSX file stream.
 
-Online experience address: [Luckysheet Demo](https://dream-num.github.io/LuckysheetDemo/)
+Online experience address: [Luckysheet Export Demo](http://luckysheet.lashuju.com/lucky/)
 
 ## Function
 
@@ -157,7 +157,7 @@ ZH
 
 Luckysheet导出到XLSX文件，前端传入luckysheet json，后端返回XLSX文件流。
 
-在线体验地址：[Luckysheet Demo](https://dream-num.github.io/LuckysheetDemo/)
+在线体验地址：[Luckysheet 导出 Demo](http://luckysheet.lashuju.com/lucky/)
 
 ## 功能
 
