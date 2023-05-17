@@ -90,7 +90,6 @@ Check whether the startup is successful
 ```shell
 ps aux | grep lucky-export-linux
 ```
-Printing out information like this means that the startup is successful
 
 ### 4. Front-end configuration
 
@@ -243,7 +242,6 @@ nohup ./lucky-export-linux -p 3001 >lucky-export-linux.out 2>&1 &
 ```shell
 ps aux|grep lucky-export-linux
 ```
-打印出类似这样的信息就是启动成功
 
 ### 4. 前端配置
 
