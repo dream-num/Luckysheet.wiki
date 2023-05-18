@@ -2,7 +2,7 @@ EN
 【中文文档在下方】
 ## Introduction
 
-Luckysheet is exported to an XLSX file, the front end passes in the luckysheet json, and the back end returns the XLSX file stream.
+Luckysheet export as XLSX file, the front end passes in the Luckysheet json, and the back end returns the XLSX file stream.
 
 Online experience address: [Luckysheet Export Demo](http://luckysheet.lashuju.com/lucky/)
 
@@ -154,7 +154,7 @@ function fetchAndDownloadXlsx(url,success,fail) {
 ZH
 ## 介绍
 
-Luckysheet导出到XLSX文件，前端传入luckysheet json，后端返回XLSX文件流。
+Luckysheet导出为XLSX文件，前端传入Luckysheet json，后端返回XLSX文件流。
 
 在线体验地址：[Luckysheet 导出 Demo](http://luckysheet.lashuju.com/lucky/)
 
