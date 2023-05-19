@@ -150,8 +150,10 @@ function fetchAndDownloadXlsx(url,success,fail) {
      })
          .then((response) => response.blob())
          .then((blob) => {
-             const filename = luckyJson.title + '.xlsx';
-             downloadXlsx(blob, filename);
+             if(blob.type === "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"){
+                 const filename = luckyJson.title + '.xlsx';
+                 downloadXlsx(blob, filename);
+             }  
          })
          .catch((error) => {
              console.error('fetch error:', error);
@@ -308,8 +310,10 @@ function fetchAndDownloadXlsx(url,success,fail) {
     })
         .then((response) => response.blob())
         .then((blob) => {
-            const filename = luckyJson.title + '.xlsx';
-            downloadXlsx(blob, filename);
+             if(blob.type === "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"){
+                 const filename = luckyJson.title + '.xlsx';
+                 downloadXlsx(blob, filename);
+             }
         })
         .catch((error) => {
             console.error('fetch error:', error);
