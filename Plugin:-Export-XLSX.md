@@ -57,13 +57,13 @@ sheet.data[row][column]
 - [ ] Horizontal scroll bar position
 - [ ] Vertical scroll bar position
 
-## use
+## Usage
 
-### 1. Download executable file
+### 1. Download the export plugin
 
-Download executable file `lucky-export-linux` and temporary license file `SecretKey.txt` for deployment to linux server
+Download the export plug-in compressed package, unzip the executable file `lucky-export-linux` and the temporary License file `SecretKey.txt`, which can be used to deploy to the linux server
 
-Address: [to be released]
+Address: [Luckysheet Plugin Download](http://lucky.lashuju.com/index.html)
 
 ### 2. Upload to server
 
@@ -225,11 +225,11 @@ sheet.data[row][column]
 
 ## 使用
 
-### 1. 下载可执行文件
+### 1. 下载导出插件
 
-下载用于部署到linux服务器上的可执行文件 `lucky-export-linux` 和 临时License 文件 `SecretKey.txt`
+下载导出插件压缩包，解压出可执行文件 `lucky-export-linux` 和 临时 License 文件 `SecretKey.txt`，可用于部署到linux服务器上
 
-地址：[待发布]
+地址：[Luckysheet 插件下载](http://lucky.lashuju.com/index.html)
 
 ### 2. 上传到服务器
 
