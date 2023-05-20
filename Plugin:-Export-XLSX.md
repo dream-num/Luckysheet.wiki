@@ -61,13 +61,13 @@ sheet.data[row][column]
 
 ### 1. Download executable file
 
-Download executable file `lucky-export-linux` and License file `SecretKey.txt` for deployment to linux server
+Download executable file `lucky-export-linux` and temporary license file `SecretKey.txt` for deployment to linux server
 
 Address: [to be released]
 
 ### 2. Upload to server
 
-Use an FTP tool such as FileZilla to transfer the `lucky-export-linux` file to any empty directory on the server, such as the `/software/lucky` directory
+Use an FTP tool such as FileZilla to transfer the `lucky-export-linux` and `SecretKey.txt` files to any empty directory on the server, such as the `/software/lucky` directory
 
 Fix Permission denied issue
 ```shell
@@ -159,6 +159,11 @@ function fetchAndDownloadXlsx(url,success,fail) {
          });
 }
 ```
+
+## Notice
+
+After the experience is complete, please contact sales to purchase a permanent license in time. Replace the License file `SecretKey.txt` and restart the service to take effect.
+
 ---
 ZH
 ## 介绍
@@ -222,13 +227,13 @@ sheet.data[row][column]
 
 ### 1. 下载可执行文件
 
-下载用于部署到linux服务器上的可执行文件 `lucky-export-linux` 和 License 文件 `SecretKey.txt`
+下载用于部署到linux服务器上的可执行文件 `lucky-export-linux` 和 临时License 文件 `SecretKey.txt`
 
 地址：[待发布]
 
 ### 2. 上传到服务器
 
-使用 FTP 工具比如 FileZilla，传输 `lucky-export-linux` 文件到服务器任意空白目录，比如`/software/lucky`目录下
+使用 FTP 工具比如 FileZilla，传输 `lucky-export-linux` 和 `SecretKey.txt` 文件到服务器任意空白目录，比如`/software/lucky`目录下
 
 修复 Permission denied 问题
 ```shell
@@ -318,3 +323,7 @@ function fetchAndDownloadXlsx(url,success,fail) {
         });
 }
 ```
+
+## 注意
+
+体验完成之后，请及时联系销售购买永久License。替换 License 文件 `SecretKey.txt` 重启服务即可生效。
