@@ -36,7 +36,7 @@ luckysheet. create({
 
 
 ## Notice
-After the experience is complete, please contact sales to purchase a permanent license in time. Replace the License file SecretKey.txt and restart the service to take effect.
+After the experience is complete, please contact sales to purchase a permanent license in time. Replace the License file SecretKey.txt.
 
 ZH
 
@@ -75,4 +75,4 @@ luckysheet. create({
 ```
 
 ## 注意
-   体验完成之后，请及时联系销售购买永久License。替换 License 文件 SecretKey.txt 重启服务即可生效。
+   体验完成之后，请及时联系销售购买永久License。替换 License 文件 SecretKey.txt。
