@@ -15,11 +15,13 @@ EN 【中文文档在下方】
 
    Address: [Luckysheet Plugin Download](http://lucky.lashuju.com/index.html)
 
-2. Put it in the designated directory of the project
+2. Pull Origin Code
+
+3. Put it in the designated directory of the project
 
    Put it in luskysheet/src/expandPlugins/print folder.
 
-3. Configuration
+4. Configuration
 
    The front end of Luckysheet already supports the print button on the toolbar through configuration
 
@@ -33,6 +35,8 @@ luckysheet. create({
      }]
 })
 ```
+
+5. Code packaging
 
 
 ## Notice
@@ -56,11 +60,13 @@ Luckysheet打印插件
 
    地址：[Luckysheet 插件下载](http://lucky.lashuju.com/index.html)
 
-2. 放到项目指定位置
+2. 拉取源码
+
+3. 放到项目指定位置
 
    放到 luskysheet/src/expandPlugins/print 文件夹下
 
-3. 配置
+4. 配置
 
    luckysheet前端已经在工具栏配置打印按钮了
 ```
@@ -73,6 +79,8 @@ luckysheet. create({
      }]
 })
 ```
+
+5.重新打包
 
 ## 注意
    体验完成之后，请及时联系销售购买永久License。替换 License 文件 SecretKey.txt。
