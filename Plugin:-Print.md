@@ -1,12 +1,12 @@
 EN 【中文文档在下方】
 
 ## Introduction
-Luckysheet Print Plugin
+   Luckysheet Print Plugin
 
-Online experience address: [Luckysheet Export Demo](http://luckysheet.lashuju.com/lucky/)
+   Online experience address: [Luckysheet Export Demo](http://luckysheet.lashuju.com/lucky/)
 
-Function
-Print the current worksheet or selected range.
+## Function
+   Print the current worksheet or selected range.
 
 
 ## Usage
@@ -36,7 +36,7 @@ luckysheet. create({
 
 
 ## Notice
-After the experience is complete, please contact sales to purchase a permanent license in time. Replace the License file SecretKey.txt.
+   After the experience is complete, please contact sales to purchase a permanent license in time. Replace the License file SecretKey.txt.
 
 ZH
 
