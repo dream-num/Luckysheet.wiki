@@ -80,16 +80,15 @@ chmod 777 lucky-export-linux
 startup parameters
 - -p: port, [optional]
 - -c: cross-domain settings, the domain name to open access, [optional]
-- -l: License, [required]
 
 linux
 ```shell
 cd /software/lucky
-# Run the test directly in the current window, -p can change the port as needed, -l fill in the License
-./lucky-export-linux -p 3001  -l 614f7f38530171ea4f475c60aeeb6eb82e01088a152c48e9b3f2ee404acb2970209cd579bc45efdafc11b84184b4d07a073868f868247b36ba2c2b1bb29aa2b6e795472181c13cebf1aa9336ad19ee5557acc76afd64871880e09d4a6f99b4f3722ea8fdf9118cc4ec7d53fd21f36a4606601667122bf178318bbc8560fdc417067e8d39597bc2a383ca0c5f0722f23dd736a8dcf22377e2283a0ddb30175cf3973c9a1d9f73fd5634350bb159547f92a4ab930069ce953b9487ac4f99ff42ba7b06fda4089f0eddfcd7a814172d2a63deb0cb683397d692cd4292d8f93b71e19eecfb4481d6282744f32647e67d5274b2649c88712fcb513c191502546bcfb1
+# Run the test directly in the current window, -p can change the port as needed
+./lucky-export-linux -p 3001
 
 # Keep running in the background
-nohup ./lucky-export-linux -p 3001  -l 614f7f38530171ea4f475c60aeeb6eb82e01088a152c48e9b3f2ee404acb2970209cd579bc45efdafc11b84184b4d07a073868f868247b36ba2c2b1bb29aa2b6e795472181c13cebf1aa9336ad19ee5557acc76afd64871880e09d4a6f99b4f3722ea8fdf9118cc4ec7d53fd21f36a4606601667122bf178318bbc8560fdc417067e8d39597bc2a383ca0c5f0722f23dd736a8dcf22377e2283a0ddb30175cf3973c9a1d9f73fd5634350bb159547f92a4ab930069ce953b9487ac4f99ff42ba7b06fda4089f0eddfcd7a814172d2a63deb0cb683397d692cd4292d8f93b71e19eecfb4481d6282744f32647e67d5274b2649c88712fcb513c191502546bcfb1
+nohup ./lucky-export-linux -p 3001
  >lucky-export-linux.out 2>&1 &
 ```
 After execution, `Ctrl+C` can exit the interaction
@@ -242,15 +241,14 @@ chmod 777 lucky-export-linux
 启动参数
 - -p: 端口，[可选]
 - -c: 跨域设置，要开放访问的域名，[可选]
-- -l：License，[必传]
 
 linux
 ```shell
 cd /software/lucky
-# 当前窗口直接运行测试，-p 可以根据需要更改端口，-l 填入License
-./lucky-export-linux -p 3001 -l 614f7f38530171ea4f475c60aeeb6eb82e01088a152c48e9b3f2ee404acb2970209cd579bc45efdafc11b84184b4d07a073868f868247b36ba2c2b1bb29aa2b6e795472181c13cebf1aa9336ad19ee5557acc76afd64871880e09d4a6f99b4f3722ea8fdf9118cc4ec7d53fd21f36a4606601667122bf178318bbc8560fdc417067e8d39597bc2a383ca0c5f0722f23dd736a8dcf22377e2283a0ddb30175cf3973c9a1d9f73fd5634350bb159547f92a4ab930069ce953b9487ac4f99ff42ba7b06fda4089f0eddfcd7a814172d2a63deb0cb683397d692cd4292d8f93b71e19eecfb4481d6282744f32647e67d5274b2649c88712fcb513c191502546bcfb1
+# 当前窗口直接运行测试，-p 可以根据需要更改端口
+./lucky-export-linux -p 3001
 # 保持后台运行
-nohup ./lucky-export-linux -p 3001 -l 614f7f38530171ea4f475c60aeeb6eb82e01088a152c48e9b3f2ee404acb2970209cd579bc45efdafc11b84184b4d07a073868f868247b36ba2c2b1bb29aa2b6e795472181c13cebf1aa9336ad19ee5557acc76afd64871880e09d4a6f99b4f3722ea8fdf9118cc4ec7d53fd21f36a4606601667122bf178318bbc8560fdc417067e8d39597bc2a383ca0c5f0722f23dd736a8dcf22377e2283a0ddb30175cf3973c9a1d9f73fd5634350bb159547f92a4ab930069ce953b9487ac4f99ff42ba7b06fda4089f0eddfcd7a814172d2a63deb0cb683397d692cd4292d8f93b71e19eecfb4481d6282744f32647e67d5274b2649c88712fcb513c191502546bcfb1 >lucky-export-linux.out 2>&1 &
+nohup ./lucky-export-linux -p 3001 >lucky-export-linux.out 2>&1 &
 ```
 执行后 `Ctrl+C` 退出交互即可
 
