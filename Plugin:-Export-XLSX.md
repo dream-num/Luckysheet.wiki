@@ -202,6 +202,9 @@ sheet.data[row][column]
 - [x] sheet.defaultRowHeight：默认行高
 - [x] sheet.defaultColWidth：默认列宽
 - [x] sheet.hyperlink：超链接
+- [ ] sheet.frozen：冻结
+- [ ] sheet.filter：筛选
+- [ ] sheet.dataVerification：数据验证
 
 ### worksheet配置
 
@@ -211,6 +214,8 @@ sheet.data[row][column]
 - [x] sheet.config.columnlen：列宽
 - [x] sheet.config.rowhidden：隐藏行
 - [x] sheet.config.colhidden：隐藏列
+- [ ] sheet.config.authority：工作表保护
+
 
 ### workbook配置
 
