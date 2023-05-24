@@ -102,7 +102,6 @@ ps aux | grep lucky-export-linux
 
 ### 4. Front-end configuration
 
-#### Option One
 The front end of Luckysheet already supports the export button on the toolbar through configuration
 ```js
 luckysheet. create({
@@ -115,52 +114,6 @@ luckysheet. create({
 })
 ```
 Among them, you need to update your own server interface address url
-
-#### Option Two
-
-custom export button
-```html
-<button id="export-xlsx">Export XLSX</button>
-```
-
-Listen and request the interface to export XLSX files
-```js
-const exportBtn = document. getElementById('export-xlsx');
-exportBtn.addEventListener('click', fetchAndDownloadXlsx);
-
-function downloadXlsx(data, filename) {
-     const blob = new Blob([data], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
-     const url = URL.createObjectURL(blob);
-     const link = document. createElement('a');
-     link.href = url;
-     link.download = filename;
-     link. click();
-     URL.revokeObjectURL(url);
-}
-
-function fetchAndDownloadXlsx(url,success,fail) {
-     // Pay attention to initialize luckysheet in advance
-     const luckyJson = luckysheet.toJson();
-
-     fetch('http://localhost:3001/luckyToXlsx', {
-         method: 'POST',
-         headers: {
-             'Content-Type': 'application/json'
-         },
-         body: JSON.stringify(luckyJson)
-     })
-         .then((response) => response.blob())
-         .then((blob) => {
-             if(blob.type === "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"){
-                 const filename = luckyJson.title + '.xlsx';
-                 downloadXlsx(blob, filename);
-             }  
-         })
-         .catch((error) => {
-             console.error('fetch error:', error);
-         });
-}
-```
 
 ## Notice
 
@@ -273,7 +226,6 @@ ps aux|grep lucky-export-linux
 
 ### 4. 前端配置
 
-#### 方案一
 Luckysheet前端已经支持通过配置开启工具栏的导出按钮
 ```js
 luckysheet.create({
@@ -287,51 +239,6 @@ luckysheet.create({
 ```
 其中需要更新自己服务器接口地址url
 
-#### 方案二
-
-自定义导出按钮
-```html
-<button id="export-xlsx">Export XLSX</button>
-```
-
-监听并请求接口导出XLSX文件
-```js
-const exportBtn = document.getElementById('export-xlsx');
-exportBtn.addEventListener('click', fetchAndDownloadXlsx);
-
-function downloadXlsx(data, filename) {
-    const blob = new Blob([data], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = filename;
-    link.click();
-    URL.revokeObjectURL(url);
-}
-
-function fetchAndDownloadXlsx(url,success,fail) {
-    // 注意提前初始化luckysheet
-    const luckyJson = luckysheet.toJson();
-
-    fetch('http://localhost:3001/luckyToXlsx', {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/json'
-        },
-        body: JSON.stringify(luckyJson)
-    })
-        .then((response) => response.blob())
-        .then((blob) => {
-             if(blob.type === "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"){
-                 const filename = luckyJson.title + '.xlsx';
-                 downloadXlsx(blob, filename);
-             }
-        })
-        .catch((error) => {
-            console.error('fetch error:', error);
-        });
-}
-```
 
 ## 注意
 
