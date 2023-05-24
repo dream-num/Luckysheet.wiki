@@ -36,6 +36,8 @@ sheet.data[row][column]
 - [x] sheet.defaultRowHeight: default row height
 - [x] sheet.defaultColWidth: default column width
 - [x] sheet.hyperlink: hyperlink
+- [x] sheet.images: images (fixed positioning not supported)
+- [x] sheet.chart: chart (as image)
 
 ### worksheet configuration
 
@@ -205,6 +207,8 @@ sheet.data[row][column]
 - [ ] sheet.frozen：冻结
 - [ ] sheet.filter：筛选
 - [ ] sheet.dataVerification：数据验证
+- [x] sheet.images：图片（固定定位不支持）
+- [x] sheet.chart：图表（作为图片）
 
 ### worksheet配置
 
