@@ -29,7 +29,7 @@ sheet.data[row][column]
 - [x] ct: number format
 - [x] f: formula (Dynamic arrays do not support)
 - [x] ps: comments
-- [ ] rich text
+- [x] rich text
 
 ### worksheet properties
 
@@ -150,7 +150,7 @@ sheet.data[row][column]
 - [x] ct: 数字格式
 - [x] f: 公式(动态数组不支持)
 - [x] ps: 批注
-- [ ] 富文本
+- [x] 富文本
 
 ### worksheet属性
 
