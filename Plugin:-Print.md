@@ -15,7 +15,7 @@ EN 【中文文档在下方】
 
    Address: [Luckysheet Plugin Download](http://lucky.lashuju.com/index.html)
 
-2. Pull latest Origin Code of luckysheet
+2. [Pull latest Origin Code of luckysheet](https://github.com/dream-num/Luckysheet)
 
 3. Put it in the designated directory of the project
 
@@ -60,7 +60,7 @@ Luckysheet打印插件
 
    地址：[Luckysheet 插件下载](http://lucky.lashuju.com/index.html)
 
-2. 拉取luckysheet最新源码
+2. [拉取luckysheet最新源码](https://github.com/dream-num/Luckysheet)
 
 3. 放到项目指定位置
 
