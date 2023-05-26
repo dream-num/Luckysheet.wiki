@@ -28,8 +28,8 @@ sheet.data[row][column]
 - [x] tb: Text word wrapping
 - [x] ct: number format
 - [x] f: formula (Dynamic arrays do not support)
-- [x] ps: comments
-- [x] rich text
+- [ ] ps: comments
+- [ ] rich text
 
 ### worksheet properties
 
@@ -149,8 +149,8 @@ sheet.data[row][column]
 - [x] tb: 文本自动换行
 - [x] ct: 数字格式
 - [x] f: 公式(动态数组不支持)
-- [x] ps: 批注
-- [x] 富文本
+- [ ] ps: 批注
+- [ ] 富文本
 
 ### worksheet属性
 
