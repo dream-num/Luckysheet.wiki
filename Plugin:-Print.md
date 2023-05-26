@@ -15,22 +15,22 @@ EN 【中文文档在下方】
 
    Address: [Luckysheet Plugin Download](http://lucky.lashuju.com/index.html)
 
-2. Pull Origin Code
+2. Pull latest Origin Code of luckysheet
 
 3. Put it in the designated directory of the project
 
-   Put it in luskysheet/src/expandPlugins/print folder.
+   Put print.js in luskysheet/src/expandPlugins/print folder.
 
 4. Configuration
 
-   The front end of Luckysheet already supports the print button on the toolbar through configuration
+   The front end of Luckysheet already supports the print button on the toolbar through configuration，Perform the following configuration during project initialization：
 
 ```
 luckysheet. create({
      plugins:[{
          name: 'print',
          config:{
-            license: 'Your License'
+            license: 'Your License(content of SecretKey.txt)'
          }
      }]
 })
@@ -60,21 +60,21 @@ Luckysheet打印插件
 
    地址：[Luckysheet 插件下载](http://lucky.lashuju.com/index.html)
 
-2. 拉取源码
+2. 拉取luckysheet最新源码
 
 3. 放到项目指定位置
 
-   放到 luskysheet/src/expandPlugins/print 文件夹下
+   将print.js放到 luskysheet/src/expandPlugins/print 文件夹下
 
 4. 配置
 
-   luckysheet前端已经在工具栏配置打印按钮了
+   luckysheet前端已经在工具栏配置打印按钮了，项目初始化时进行如下相应配置：
 ```
-luckysheet. create({
+luckysheet.create({
      plugins:[{
          name: 'print',
          config:{
-            license: 'Your License'
+            license: 'Your License(SecretKey.txt文件中的字符串)'
          }
      }]
 })
