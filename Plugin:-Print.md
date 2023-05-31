@@ -69,12 +69,12 @@ Luckysheet打印插件
 4. 配置
 
    luckysheet前端已经在工具栏配置打印按钮了，项目初始化时进行如下相应配置：<br/>
-   1 options: luckysheet初始化时的配置，具体看[文档地址](https://github.com/dream-num/Luckysheet/blob/master/docs/zh/guide/config.md) <br/>
+   1 options:  luckysheet初始化时的配置，具体看[文档地址](https://github.com/dream-num/Luckysheet/blob/master/docs/zh/guide/config.md) <br/>
    2 在options中加入plugins, 具体看[plugins说明](https://github.com/dream-num/Luckysheet/blob/master/docs/zh/guide/config.md#plugins) <br/>
    3 在plugins数组中加入打印配置，说明如下：<br/>
    4 name： 插件名字，写死为'print',不要变动 <br/>
-   5 config: 打印插件初始化配置对象，目前只有一项配置，说明如下： <br/>
-   6 license: 激活打印功能的凭证，下载打印插件压缩包，解压后的解压包中SecretKey.txt文件中的字符串
+   5 config:  打印插件初始化配置对象，目前只有一项配置，说明如下： <br/>
+   6 license:  激活打印功能的凭证，下载打印插件压缩包，解压后的解压包中SecretKey.txt文件中的字符串
 ```
 luckysheet.create({
      ...options,
