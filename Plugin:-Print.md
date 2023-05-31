@@ -86,6 +86,7 @@ luckysheet.create({
      }]
 })
 ```
+下面是源码中index.html中的项目初始化例子：
 ![image](https://github.com/dream-num/Luckysheet/assets/40351140/61197b9b-973b-4ee7-aab4-5f14ebb361a2)
 
 5.重新打包
