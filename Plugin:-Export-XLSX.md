@@ -227,6 +227,7 @@ ps aux|grep lucky-export-linux
 ### 4. 前端配置
 
 Luckysheet前端配置开启工具栏的导出按钮，确保使用Github上 [Luckysheet最新代码](https://github.com/dream-num/Luckysheet/)
+
 ```js
 luckysheet.create({
     plugins:[{
