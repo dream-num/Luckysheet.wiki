@@ -102,7 +102,7 @@ ps aux | grep lucky-export-linux
 
 ### 4. Front-end configuration
 
-The front end of Luckysheet already supports the export button on the toolbar through configuration
+Luckysheet front-end configuration enables the export button of the toolbar, and ensures that [Luckysheet latest code] (https://github.com/dream-num/Luckysheet/) on Github is used
 ```js
 luckysheet. create({
      plugins:[{
@@ -226,7 +226,7 @@ ps aux|grep lucky-export-linux
 
 ### 4. 前端配置
 
-Luckysheet前端已经支持通过配置开启工具栏的导出按钮
+Luckysheet前端配置开启工具栏的导出按钮，确保使用Github上 [Luckysheet最新代码](https://github.com/dream-num/Luckysheet/)
 ```js
 luckysheet.create({
     plugins:[{
