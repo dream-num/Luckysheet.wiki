@@ -44,6 +44,8 @@ sheet.data[row][column]
 - [x] sheet.frozen: Freeze
 - [x] sheet.filter_select: auto filter (only supports range)
 - [x] sheet.color: tab color
+- [x] sheet.row: row count
+- [x] sheet.column: column count
 
 ### worksheet configuration
 
@@ -178,6 +180,8 @@ sheet.data[row][column]
 - [x] sheet.frozen：冻结
 - [x] sheet.filter_select：自动筛选（只支持范围）
 - [x] sheet.color: sheet标签颜色
+- [x] sheet.row: 行数
+- [x] sheet.column: 列数
 
 ### worksheet配置
 
