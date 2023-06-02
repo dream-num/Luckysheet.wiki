@@ -38,6 +38,11 @@ sheet.data[row][column]
 - [x] sheet.hyperlink: hyperlink
 - [x] sheet.images: images (fixed positioning not supported)
 - [x] sheet.chart: chart (as image)
+- [x] sheet.zoomRatio: zoom ratio
+- [x] sheet.hide: whether to hide
+- [x] sheet.name: name
+- [x] sheet.frozen: Freeze
+- [x] sheet.filter_select: auto filter (only supports range)
 
 ### worksheet configuration
 
@@ -167,6 +172,11 @@ sheet.data[row][column]
 - [x] sheet.dataVerification：数据验证
 - [x] sheet.images：图片（固定定位不支持）
 - [x] sheet.chart：图表（作为图片）
+- [x] sheet.zoomRatio：缩放比例
+- [x] sheet.hide：是否隐藏
+- [x] sheet.name： 名称
+- [x] sheet.frozen：冻结
+- [x] sheet.filter_select：自动筛选（只支持范围）
 
 ### worksheet配置
 
@@ -181,12 +191,6 @@ sheet.data[row][column]
 
 ### workbook配置
 
-- [x] 缩放比例
-- [x] 是否隐藏
-- [ ] 是否激活
-- [x] sheet 名称
-- [x] 冻结
-- [x] 自动筛选（只支持范围）
 
 ## 使用
 
