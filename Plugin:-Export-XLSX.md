@@ -36,8 +36,6 @@ sheet.data[row][column]
 - [x] sheet.defaultRowHeight: default row height
 - [x] sheet.defaultColWidth: default column width
 - [x] sheet.hyperlink: hyperlink
-- [x] sheet.frozen: Freeze
-- [x] sheet.filter: filter
 - [x] sheet.luckysheet_conditionformat_save: conditional formatting (dates and duplicate values are not supported)
 - [x] sheet.luckysheet_alternateformat_save: alternate color (turned to background color)
 - [x] sheet.dataVerification: data verification
@@ -167,8 +165,6 @@ sheet.data[row][column]
 - [x] sheet.defaultRowHeight：默认行高
 - [x] sheet.defaultColWidth：默认列宽
 - [x] sheet.hyperlink：超链接
-- [x] sheet.frozen：冻结
-- [x] sheet.filter：筛选
 - [x] sheet.luckysheet_conditionformat_save：条件格式（日期和重复值不支持）
 - [x] sheet.luckysheet_alternateformat_save：交替颜色（转为背景色）
 - [x] sheet.dataVerification：数据验证
