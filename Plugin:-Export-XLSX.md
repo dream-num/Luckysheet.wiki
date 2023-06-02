@@ -43,6 +43,7 @@ sheet.data[row][column]
 - [x] sheet.name: name
 - [x] sheet.frozen: Freeze
 - [x] sheet.filter_select: auto filter (only supports range)
+- [x] sheet.color: tab color
 
 ### worksheet configuration
 
@@ -58,7 +59,6 @@ sheet.data[row][column]
 
 - [x] scaling ratio
 - [x] hide
-- [ ] activate
 - [x] sheet name
 - [x] Freeze
 - [x] autofilter (only ranges are supported)
@@ -177,6 +177,7 @@ sheet.data[row][column]
 - [x] sheet.name： 名称
 - [x] sheet.frozen：冻结
 - [x] sheet.filter_select：自动筛选（只支持范围）
+- [x] sheet.color: sheet标签颜色
 
 ### worksheet配置
 
