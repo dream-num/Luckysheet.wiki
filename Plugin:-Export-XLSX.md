@@ -36,6 +36,10 @@ sheet.data[row][column]
 - [x] sheet.defaultRowHeight: default row height
 - [x] sheet.defaultColWidth: default column width
 - [x] sheet.hyperlink: hyperlink
+- [x] sheet.frozen: Freeze
+- [x] sheet.filter: filter
+- [x] sheet.luckysheet_conditionformat_save: conditional formatting (dates and duplicate values are not supported)
+- [x] sheet.dataVerification: data verification
 - [x] sheet.images: images (fixed positioning not supported)
 - [x] sheet.chart: chart (as image)
 - [x] sheet.zoomRatio: zoom ratio
@@ -43,7 +47,7 @@ sheet.data[row][column]
 - [x] sheet.name: name
 - [x] sheet.frozen: Freeze
 - [x] sheet.filter_select: auto filter (only supports range)
-- [x] sheet.color: tab color
+- [x] sheet.color: sheet tab color
 - [x] sheet.row: row count
 - [x] sheet.column: column count
 
@@ -56,14 +60,6 @@ sheet.data[row][column]
 - [x] sheet.config.rowhidden: hide rows
 - [x] sheet.config.colhidden: Hidden columns
 - [x] sheet.config.authority: sheet protection
-
-### workbook configuration
-
-- [x] scaling ratio
-- [x] hide
-- [x] sheet name
-- [x] Freeze
-- [x] autofilter (only ranges are supported)
 
 
 ## Usage
@@ -171,12 +167,13 @@ sheet.data[row][column]
 - [x] sheet.hyperlink：超链接
 - [x] sheet.frozen：冻结
 - [x] sheet.filter：筛选
+- [x] sheet.luckysheet_conditionformat_save：条件格式（日期和重复值不支持）
 - [x] sheet.dataVerification：数据验证
 - [x] sheet.images：图片（固定定位不支持）
 - [x] sheet.chart：图表（作为图片）
 - [x] sheet.zoomRatio：缩放比例
 - [x] sheet.hide：是否隐藏
-- [x] sheet.name： 名称
+- [x] sheet.name：名称
 - [x] sheet.frozen：冻结
 - [x] sheet.filter_select：自动筛选（只支持范围）
 - [x] sheet.color: sheet标签颜色
@@ -192,10 +189,6 @@ sheet.data[row][column]
 - [x] sheet.config.rowhidden：隐藏行
 - [x] sheet.config.colhidden：隐藏列
 - [x] sheet.config.authority：工作表保护
-
-
-### workbook配置
-
 
 ## 使用
 
