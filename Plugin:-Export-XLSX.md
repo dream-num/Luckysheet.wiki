@@ -47,6 +47,7 @@ sheet.data[row][column]
 - [x] sheet.hide: whether to hide
 - [x] sheet.name: name
 - [x] sheet.frozen: Freeze
+- [x] sheet.showGridLines: whether to show grid lines
 - [x] sheet.filter_select: auto filter (only supports range)
 - [x] sheet.color: sheet tab color
 - [x] sheet.row: row count
@@ -177,6 +178,7 @@ sheet.data[row][column]
 - [x] sheet.hide：是否隐藏
 - [x] sheet.name：名称
 - [x] sheet.frozen：冻结
+- [x] sheet.showGridLines：是否展示网格线
 - [x] sheet.filter_select：自动筛选（只支持范围）
 - [x] sheet.color: sheet标签颜色
 - [x] sheet.row: 行数
