@@ -39,6 +39,7 @@ sheet.data[row][column]
 - [x] sheet.frozen: Freeze
 - [x] sheet.filter: filter
 - [x] sheet.luckysheet_conditionformat_save: conditional formatting (dates and duplicate values are not supported)
+- [x] sheet.luckysheet_alternateformat_save: alternate color (turned to background color)
 - [x] sheet.dataVerification: data verification
 - [x] sheet.images: images (fixed positioning not supported)
 - [x] sheet.chart: chart (as image)
@@ -168,6 +169,7 @@ sheet.data[row][column]
 - [x] sheet.frozen：冻结
 - [x] sheet.filter：筛选
 - [x] sheet.luckysheet_conditionformat_save：条件格式（日期和重复值不支持）
+- [x] sheet.luckysheet_alternateformat_save：交替颜色（转为背景色）
 - [x] sheet.dataVerification：数据验证
 - [x] sheet.images：图片（固定定位不支持）
 - [x] sheet.chart：图表（作为图片）
