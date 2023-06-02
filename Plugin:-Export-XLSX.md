@@ -28,8 +28,8 @@ sheet.data[row][column]
 - [x] tb: Text word wrapping
 - [x] ct: number format
 - [x] f: formula (Dynamic arrays do not support)
-- [ ] ps: comments
-- [ ] rich text
+- [x] ps: comments
+- [x] rich text
 
 ### worksheet properties
 
@@ -47,17 +47,17 @@ sheet.data[row][column]
 - [x] sheet.config.columnlen: column width
 - [x] sheet.config.rowhidden: hide rows
 - [x] sheet.config.colhidden: Hidden columns
+- [x] sheet.config.authority: sheet protection
 
 ### workbook configuration
 
-- [ ] scaling ratio
-- [ ] Maximum line number
-- [ ] Maximum column number
-- [ ] Activate now
+- [x] scaling ratio
+- [x] hide
+- [ ] activate
 - [x] sheet name
-- [ ] Activate selection
-- [ ] Horizontal scroll bar position
-- [ ] Vertical scroll bar position
+- [x] Freeze
+- [x] autofilter (only ranges are supported)
+
 
 ## Usage
 
@@ -154,17 +154,17 @@ sheet.data[row][column]
 - [x] tb: 文本自动换行
 - [x] ct: 数字格式
 - [x] f: 公式(动态数组不支持)
-- [ ] ps: 批注
-- [ ] 富文本
+- [x] ps: 批注
+- [x] 富文本
 
 ### worksheet属性
 
 - [x] sheet.defaultRowHeight：默认行高
 - [x] sheet.defaultColWidth：默认列宽
 - [x] sheet.hyperlink：超链接
-- [ ] sheet.frozen：冻结
-- [ ] sheet.filter：筛选
-- [ ] sheet.dataVerification：数据验证
+- [x] sheet.frozen：冻结
+- [x] sheet.filter：筛选
+- [x] sheet.dataVerification：数据验证
 - [x] sheet.images：图片（固定定位不支持）
 - [x] sheet.chart：图表（作为图片）
 
@@ -176,19 +176,17 @@ sheet.data[row][column]
 - [x] sheet.config.columnlen：列宽
 - [x] sheet.config.rowhidden：隐藏行
 - [x] sheet.config.colhidden：隐藏列
-- [ ] sheet.config.authority：工作表保护
+- [x] sheet.config.authority：工作表保护
 
 
 ### workbook配置
 
-- [ ] 缩放比例
-- [ ] 最大行号
-- [ ] 最大列号
+- [x] 缩放比例
+- [x] 是否隐藏
 - [ ] 是否激活
 - [x] sheet 名称
-- [ ] 激活选区
-- [ ] 横向滚动条位置
-- [ ] 竖向滚动条位置
+- [x] 冻结
+- [x] 自动筛选（只支持范围）
 
 ## 使用
 
