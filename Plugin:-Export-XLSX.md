@@ -268,4 +268,4 @@ luckysheet.create({
 ```
 即可打印出服务器唯一key值，将这个key值发给我们
 
-2.拿到我们给你License，替换 服务器上的License 文件 `SecretKey.txt` 重启服务即可生效。
+2.拿到我们给你的License，替换服务器上的License 文件 `SecretKey.txt` 重启服务即可生效。
