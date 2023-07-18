@@ -125,7 +125,16 @@ Among them, you need to update your own server interface address url
 
 ## Notice
 
-After the experience is complete, please contact sales to purchase a permanent license in time. Replace the License file `SecretKey.txt` and restart the service to take effect.
+After the experience is complete, please contact sales to purchase a permanent license in time.
+
+1. We use the offline activation method, which requires you to run it on the server
+```sh
+./lucky-export-linux -k true
+```
+You can print out the unique key value of the server and send this key value to us
+
+2. Get the license we gave you, replace the license file `SecretKey.txt` on the server and restart the service to take effect.
+
 
 ---
 ZH
@@ -249,7 +258,14 @@ luckysheet.create({
 ```
 其中需要更新自己服务器接口地址url
 
-
 ## 注意
 
-体验完成之后，请及时联系销售购买永久License。替换 License 文件 `SecretKey.txt` 重启服务即可生效。
+体验完成之后，请及时联系销售购买永久License。
+
+1. 我们采用离线激活的方式，需要你在要部署的服务器上运行
+```sh
+./lucky-export-linux -k true
+```
+即可打印出服务器唯一key值，将这个key值发给我们
+
+2.拿到我们给你License，替换 服务器上的License 文件 `SecretKey.txt` 重启服务即可生效。
