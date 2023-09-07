@@ -131,7 +131,9 @@ After the experience is complete, please contact sales to purchase a permanent l
 ```sh
 ./lucky-export-linux -k true
 ```
-You can print out the unique key value of the server and send this key value to us
+You can print out the unique key value of the server and send this key value to us.
+
+In addition, you need to send us the user name you registered on the official website.
 
 2. Get the license we gave you, replace the license file `SecretKey.txt` on the server and restart the service to take effect.
 
@@ -266,6 +268,8 @@ luckysheet.create({
 ```sh
 ./lucky-export-linux -k true
 ```
-即可打印出服务器唯一key值，将这个key值发给我们
+即可打印出服务器唯一key值，将这个key值发给我们。
+
+另外还需要将你在官网注册的用户名发给我们。
 
 2.拿到我们给你的License，替换服务器上的License 文件 `SecretKey.txt` 重启服务即可生效。
