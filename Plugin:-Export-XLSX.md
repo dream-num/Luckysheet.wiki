@@ -235,17 +235,19 @@ nohup ./lucky-export-linux -p 3001 >lucky-export-linux.out 2>&1 &
 ```
 执行后 `Ctrl+C` 退出交互即可
 
-如果要在Windows上执行，请使用
+查询是否启动成功
+```shell
+ps aux|grep lucky-export-linux
+```
+
+Tips：如果要在Windows上执行，请使用
 ```sh
 cd /software/lucky
 # 当前窗口直接运行测试，-p 可以根据需要更改端口
 lucky-export-win.exe -p 3001
 ```
 
-查询是否启动成功
-```shell
-ps aux|grep lucky-export-linux
-```
+
 
 ### 4. 前端配置
 
