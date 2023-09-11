@@ -239,7 +239,7 @@ nohup ./lucky-export-linux -p 3001 >lucky-export-linux.out 2>&1 &
 ```sh
 cd /software/lucky
 # 当前窗口直接运行测试，-p 可以根据需要更改端口
-lucky-export-linux.exe -p 3001
+lucky-export-win.exe -p 3001
 ```
 
 查询是否启动成功
