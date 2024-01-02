@@ -40,7 +40,8 @@ luckysheet. create({
 
 
 ## Notice
-   After the experience is complete, please contact sales to purchase a permanent license in time. Replace the License file SecretKey.txt.
+   - After the experience is complete, please contact sales to purchase a permanent license in time. Replace the License file SecretKey.txt.
+   - If you encounter the situation of printing the entire page, it may be that the style file is not imported correctly. Please check the import path of the style file.
 
 ZH
 
