@@ -92,4 +92,5 @@ luckysheet.create({
 5.重新打包
 
 ## 注意
-   体验完成之后，请及时联系销售购买永久License。替换 License 文件 SecretKey.txt。
+   - 体验完成之后，请及时联系销售购买永久License。替换 License 文件 SecretKey.txt。
+   - 如果遇到打印整个页面的情况，可能是样式文件没有引入正确，请检查下样式文件的引入路径。
